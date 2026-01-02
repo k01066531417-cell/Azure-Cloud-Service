@@ -18,6 +18,8 @@ MS Azure의 서버리스 아키텍처를 활용한 자동 이미지 리사이징
 2. **Auto-Scaling:** 컴퓨팅 자원을 미리 할당하지 않고, 요청량에 따라 Azure Functions가 자동 확장
 3. **DB Logging:** 모든 처리 이력을 SQL DB에 저장하여 추후 모니터링 및 관리 가능
 
+![Project Architecture](architecture.png)
+
 ### 💡 What I Learned
 - 클라우드 환경에서 **Storage와 Compute를 연동**하는 아키텍처 설계 능력을 길렀습니다.
 - [cite_start]실제 청구 내역(Billing)을 확인하며 **비용 효율적인 클라우드 자원 관리**의 중요성을 체득했습니다.
